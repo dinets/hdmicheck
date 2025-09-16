@@ -3662,18 +3662,6 @@
 			"value" : "X11_xkbfile_LIB-NOTFOUND"
 		},
 		{
-			"name" : "Xrandr_DIR",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "The directory containing a CMake configuration file for Xrandr."
-				}
-			],
-			"type" : "PATH",
-			"value" : "Xrandr_DIR-NOTFOUND"
-		},
-		{
 			"name" : "_CMAKE_LINKER_PUSHPOP_STATE_SUPPORTED",
 			"properties" : 
 			[

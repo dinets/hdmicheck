@@ -39,8 +39,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-vxvyyJ"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-vxvyyJ"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-azYzTn"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-azYzTn"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -50,10 +50,10 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-vxvyyJ'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-azYzTn'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_00d40
-        [1/2] /bin/g++   -DQT_QML_DEBUG    -v -o CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -c /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_d7b64
+        [1/2] /bin/g++   -DQT_QML_DEBUG    -v -o CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -c /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/bin/g++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -63,8 +63,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 14.2.0 (Debian 14.2.0-19) 
-        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D QT_QML_DEBUG /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_00d40.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccIGaGGT.s
+        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D QT_QML_DEBUG /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d7b64.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccN27NYN.s
         GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)
         	compiled by GNU C version 14.2.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.25-GMP
         
@@ -86,13 +86,13 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4
-        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/'
-         as -v --64 -o CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccIGaGGT.s
+        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/'
+         as -v --64 -o CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccN27NYN.s
         GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -v -Wl,-v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_00d40   && :
+        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -v -Wl,-v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d7b64   && :
         Using built-in specs.
         COLLECT_GCC=/bin/g++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper
@@ -105,12 +105,12 @@ events:
         gcc version 14.2.0 (Debian 14.2.0-19) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_00d40' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_00d40.'
-         /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccBp1iHm.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_00d40 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_d7b64' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d7b64.'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqP0V5s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_d7b64 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
         collect2 version 14.2.0
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccBp1iHm.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_00d40 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqP0V5s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_d7b64 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
         GNU ld (GNU Binutils for Debian) 2.44
-        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_00d40' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_00d40.'
+        COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_d7b64' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d7b64.'
         
       exitCode: 0
   -
@@ -151,10 +151,10 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-vxvyyJ']
+        ignore line: [Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-azYzTn']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_00d40]
-        ignore line: [[1/2] /bin/g++   -DQT_QML_DEBUG    -v -o CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -c /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_d7b64]
+        ignore line: [[1/2] /bin/g++   -DQT_QML_DEBUG    -v -o CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -c /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/bin/g++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -164,8 +164,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D QT_QML_DEBUG /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_00d40.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccIGaGGT.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D QT_QML_DEBUG /opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d7b64.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccN27NYN.s]
         ignore line: [GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 14.2.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.25-GMP]
         ignore line: []
@@ -187,13 +187,13 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4]
-        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccIGaGGT.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccN27NYN.s]
         ignore line: [GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] : && /bin/g++ -DQT_QML_DEBUG -v -Wl -v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_00d40   && :]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] : && /bin/g++ -DQT_QML_DEBUG -v -Wl -v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d7b64   && :]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/bin/g++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper]
@@ -206,13 +206,13 @@ events:
         ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_00d40' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_00d40.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccBp1iHm.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_00d40 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' 'QT_QML_DEBUG' '-v' '-o' 'cmTC_d7b64' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d7b64.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqP0V5s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_d7b64 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/14/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccBp1iHm.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccqP0V5s.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -228,7 +228,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-pie] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_00d40] ==> ignore
+          arg [cmTC_d7b64] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o]
@@ -241,7 +241,7 @@ events:
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -252,7 +252,7 @@ events:
           arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
         ignore line: [collect2 version 14.2.0]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccBp1iHm.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_00d40 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_00d40.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqP0V5s.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_d7b64 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_d7b64.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
@@ -281,10 +281,6 @@ events:
     message: |
       Running the CXX compiler's linker: "/usr/bin/ld" "-v"
       GNU ld (GNU Binutils for Debian) 2.44
-...
-
----
-events:
   -
     kind: "try_compile-v1"
     backtrace:
@@ -295,8 +291,8 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Fjb27A"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Fjb27A"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-0J46yd"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-0J46yd"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -305,11 +301,11 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Fjb27A'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-0J46yd'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_e22ff
-        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu++17 -o CMakeFiles/cmTC_e22ff.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Fjb27A/CheckFunctionExists.cxx
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay  CMakeFiles/cmTC_e22ff.dir/CheckFunctionExists.cxx.o -o cmTC_e22ff  /usr/lib/x86_64-linux-gnu/libX11.so  /usr/lib/x86_64-linux-gnu/libXext.so && :
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_0c87c
+        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu++17 -o CMakeFiles/cmTC_0c87c.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-0J46yd/CheckFunctionExists.cxx
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay  CMakeFiles/cmTC_0c87c.dir/CheckFunctionExists.cxx.o -o cmTC_0c87c  /usr/lib/x86_64-linux-gnu/libX11.so  /usr/lib/x86_64-linux-gnu/libXext.so && :
         
       exitCode: 0
   -
@@ -322,8 +318,8 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-kN0LRa"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-kN0LRa"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Kcmj22"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Kcmj22"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -332,11 +328,11 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-kN0LRa'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Kcmj22'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_4e8eb
-        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu++17 -o CMakeFiles/cmTC_4e8eb.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-kN0LRa/CheckFunctionExists.cxx
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname  CMakeFiles/cmTC_4e8eb.dir/CheckFunctionExists.cxx.o -o cmTC_4e8eb   && :
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_5b90c
+        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu++17 -o CMakeFiles/cmTC_5b90c.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-Kcmj22/CheckFunctionExists.cxx
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname  CMakeFiles/cmTC_5b90c.dir/CheckFunctionExists.cxx.o -o cmTC_5b90c   && :
         
       exitCode: 0
   -
@@ -349,8 +345,8 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-E0bnWM"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-E0bnWM"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-akkvca"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-akkvca"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -359,11 +355,11 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-E0bnWM'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-akkvca'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_3159e
-        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect -std=gnu++17 -o CMakeFiles/cmTC_3159e.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-E0bnWM/CheckFunctionExists.cxx
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect  CMakeFiles/cmTC_3159e.dir/CheckFunctionExists.cxx.o -o cmTC_3159e   && :
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_51cd4
+        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect -std=gnu++17 -o CMakeFiles/cmTC_51cd4.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-akkvca/CheckFunctionExists.cxx
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect  CMakeFiles/cmTC_51cd4.dir/CheckFunctionExists.cxx.o -o cmTC_51cd4   && :
         
       exitCode: 0
   -
@@ -376,8 +372,8 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-tXAtIs"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-tXAtIs"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-aRfRh0"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-aRfRh0"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -386,11 +382,11 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-tXAtIs'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-aRfRh0'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_9846e
-        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove -std=gnu++17 -o CMakeFiles/cmTC_9846e.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-tXAtIs/CheckFunctionExists.cxx
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove  CMakeFiles/cmTC_9846e.dir/CheckFunctionExists.cxx.o -o cmTC_9846e   && :
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_339fa
+        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove -std=gnu++17 -o CMakeFiles/cmTC_339fa.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-aRfRh0/CheckFunctionExists.cxx
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove  CMakeFiles/cmTC_339fa.dir/CheckFunctionExists.cxx.o -o cmTC_339fa   && :
         
       exitCode: 0
   -
@@ -403,8 +399,8 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-JAZ2SA"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-JAZ2SA"
+      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-bzrEWs"
+      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-bzrEWs"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -413,150 +409,11 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-JAZ2SA'
+        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-bzrEWs'
         
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_fa1e8
-        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat -std=gnu++17 -o CMakeFiles/cmTC_fa1e8.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-JAZ2SA/CheckFunctionExists.cxx
-        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat  CMakeFiles/cmTC_fa1e8.dir/CheckFunctionExists.cxx.o -o cmTC_fa1e8   && :
-        
-      exitCode: 0
-...
-
----
-events:
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CheckLibraryExists.cmake:69 (try_compile)"
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake:693 (check_library_exists)"
-      - "build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
-      - "CMakeLists.txt:8 (find_package)"
-    checks:
-      - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
-    directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-giMMl1"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-giMMl1"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "X11_LIB_X11_SOLO"
-      cached: true
-      stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-giMMl1'
-        
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_2c5d1
-        [1/2 90.9/sec] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu++17 -o CMakeFiles/cmTC_2c5d1.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-giMMl1/CheckFunctionExists.cxx
-        [2/2 60.6/sec] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=XOpenDisplay  CMakeFiles/cmTC_2c5d1.dir/CheckFunctionExists.cxx.o -o cmTC_2c5d1  /usr/lib/x86_64-linux-gnu/libX11.so  /usr/lib/x86_64-linux-gnu/libXext.so && :
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake:708 (check_function_exists)"
-      - "build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
-      - "CMakeLists.txt:8 (find_package)"
-    checks:
-      - "Looking for gethostbyname"
-    directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-eNkMMv"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-eNkMMv"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_HAVE_GETHOSTBYNAME"
-      cached: true
-      stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-eNkMMv'
-        
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_98a17
-        [1/2 90.9/sec] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu++17 -o CMakeFiles/cmTC_98a17.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-eNkMMv/CheckFunctionExists.cxx
-        [2/2 69.0/sec] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=gethostbyname  CMakeFiles/cmTC_98a17.dir/CheckFunctionExists.cxx.o -o cmTC_98a17   && :
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake:722 (check_function_exists)"
-      - "build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
-      - "CMakeLists.txt:8 (find_package)"
-    checks:
-      - "Looking for connect"
-    directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-DxceCv"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-DxceCv"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_HAVE_CONNECT"
-      cached: true
-      stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-DxceCv'
-        
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_6b6e2
-        [1/2 76.9/sec] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect -std=gnu++17 -o CMakeFiles/cmTC_6b6e2.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-DxceCv/CheckFunctionExists.cxx
-        [2/2 64.5/sec] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=connect  CMakeFiles/cmTC_6b6e2.dir/CheckFunctionExists.cxx.o -o cmTC_6b6e2   && :
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake:731 (check_function_exists)"
-      - "build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
-      - "CMakeLists.txt:8 (find_package)"
-    checks:
-      - "Looking for remove"
-    directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-oyniCf"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-oyniCf"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_HAVE_REMOVE"
-      cached: true
-      stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-oyniCf'
-        
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_65c5b
-        [1/2 90.9/sec] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove -std=gnu++17 -o CMakeFiles/cmTC_65c5b.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-oyniCf/CheckFunctionExists.cxx
-        [2/2 69.0/sec] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=remove  CMakeFiles/cmTC_65c5b.dir/CheckFunctionExists.cxx.o -o cmTC_65c5b   && :
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
-      - "/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake:740 (check_function_exists)"
-      - "build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
-      - "CMakeLists.txt:8 (find_package)"
-    checks:
-      - "Looking for shmat"
-    directories:
-      source: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-6oUVe7"
-      binary: "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-6oUVe7"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_HAVE_SHMAT"
-      cached: true
-      stdout: |
-        Change Dir: '/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-6oUVe7'
-        
-        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_b7ef8
-        [1/2 76.9/sec] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat -std=gnu++17 -o CMakeFiles/cmTC_b7ef8.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-6oUVe7/CheckFunctionExists.cxx
-        [2/2 62.5/sec] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat  CMakeFiles/cmTC_b7ef8.dir/CheckFunctionExists.cxx.o -o cmTC_b7ef8   && :
+        Run Build Command(s): /opt/Qt/Tools/Ninja/ninja -v cmTC_e166d
+        [1/2] /bin/g++   -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat -std=gnu++17 -o CMakeFiles/cmTC_e166d.dir/CheckFunctionExists.cxx.o -c /home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/CMakeScratch/TryCompile-bzrEWs/CheckFunctionExists.cxx
+        [2/2] : && /bin/g++ -DQT_QML_DEBUG -DCHECK_FUNCTION_EXISTS=shmat  CMakeFiles/cmTC_e166d.dir/CheckFunctionExists.cxx.o -o cmTC_e166d   && :
         
       exitCode: 0
 ...

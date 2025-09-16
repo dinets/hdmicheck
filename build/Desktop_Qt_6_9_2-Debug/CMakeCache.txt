@@ -678,9 +678,6 @@ X11_xkbfile_INCLUDE_PATH:PATH=X11_xkbfile_INCLUDE_PATH-NOTFOUND
 //Path to a library.
 X11_xkbfile_LIB:FILEPATH=X11_xkbfile_LIB-NOTFOUND
 
-//The directory containing a CMake configuration file for Xrandr.
-Xrandr_DIR:PATH=Xrandr_DIR-NOTFOUND
-
 //Value Computed by CMake
 hdmicheck_BINARY_DIR:STATIC=/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug
 
