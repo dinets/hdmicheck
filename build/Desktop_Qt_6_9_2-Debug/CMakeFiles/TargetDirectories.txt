@@ -1,0 +1,7 @@
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/hdmicheck.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/edit_cache.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/rebuild_cache.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/list_install_components.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/install.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/install/local.dir
+/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug/CMakeFiles/install/strip.dir
