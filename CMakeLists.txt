@@ -9,7 +9,13 @@ find_package(X11 REQUIRED)
 
 add_executable(hdmicheck main.cpp)
 target_link_libraries(hdmicheck PRIVATE X11::X11)
-target_link_libraries(hdmicheck PRIVATE Xrandr)
+
+# Link Xrandr if available (for RANDR events and outputs enumeration)
+if (TARGET X11::Xrandr)
+    target_link_libraries(hdmicheck PRIVATE X11::Xrandr)
+elseif (X11_Xrandr_FOUND)
+    target_link_libraries(hdmicheck PRIVATE ${X11_Xrandr_LIB})
+endif()
 
 include(GNUInstallDirs)
 install(TARGETS hdmicheck

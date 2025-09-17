@@ -12,11 +12,15 @@
 		[
 			"add_executable",
 			"install",
-			"target_link_libraries"
+			"target_link_libraries",
+			"set_target_properties",
+			"find_package"
 		],
 		"files" : 
 		[
-			"CMakeLists.txt"
+			"CMakeLists.txt",
+			"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindX11.cmake",
+			"build/Desktop_Qt_6_9_2-Debug/.qtc/package-manager/maintenance_tool_provider.cmake"
 		],
 		"nodes" : 
 		[
@@ -32,7 +36,7 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 15,
+				"line" : 21,
 				"parent" : 0
 			},
 			{
@@ -44,8 +48,30 @@
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 12,
+				"line" : 15,
 				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 8,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 322,
+				"parent" : 5
+			},
+			{
+				"file" : 1,
+				"parent" : 6
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 1182,
+				"parent" : 7
 			}
 		]
 	},
@@ -107,7 +133,22 @@
 			},
 			{
 				"backtrace" : 4,
-				"fragment" : "-lXrandr",
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libXrandr.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libXrender.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libXext.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libX11.so",
 				"role" : "libraries"
 			}
 		],

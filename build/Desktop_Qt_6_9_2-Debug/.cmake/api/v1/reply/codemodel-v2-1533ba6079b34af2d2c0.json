@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Release-51c9aeeb8fde32ded30f.json",
+					"jsonFile" : "directory-.-Debug-9fdc4d13008bafb5eeb4.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -20,7 +20,7 @@
 					]
 				}
 			],
-			"name" : "Release",
+			"name" : "Debug",
 			"projects" : 
 			[
 				{
@@ -40,7 +40,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "hdmicheck::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-hdmicheck-Release-2b5c38682d9d5ab3dbc7.json",
+					"jsonFile" : "target-hdmicheck-Debug-4787688fde2b880c44a7.json",
 					"name" : "hdmicheck",
 					"projectIndex" : 0
 				}
@@ -50,7 +50,7 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Release",
+		"build" : "/home/andrew/QT/hdmicheck/build/Desktop_Qt_6_9_2-Debug",
 		"source" : "/home/andrew/QT/hdmicheck"
 	},
 	"version" : 

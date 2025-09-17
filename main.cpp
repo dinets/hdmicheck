@@ -3,6 +3,7 @@
 #include <X11/extensions/Xrandr.h>
 #include <iostream>
 #include <cstdlib>
+#include <string>
 
 int main(int argc, char** argv)
 {
@@ -28,59 +29,70 @@ int main(int argc, char** argv)
         std::cout << "Vendor: " << vendor << std::endl;
     }
 
-    int opcode = 0, evBase = 0, errBase = 0;
-    if (!XQueryExtension(dpy, "RANDR", &opcode, &evBase, &errBase)) {
+    int xextOpcode = 0, xextEventBase = 0, xextErrorBase = 0;
+    if (!XQueryExtension(dpy, "RANDR", &xextOpcode, &xextEventBase, &xextErrorBase)) {
         std::cout << "RANDR extension not available" << std::endl;
         XCloseDisplay(dpy);
         return 0;
     }
-
-    std::cout << "RANDR extension available (event base: " << evBase << ", error base: " << errBase << ")" << std::endl;
-
-    XRRScreenResources* screenRes = XRRGetScreenResourcesCurrent(dpy, root);
-    if (!screenRes) {
-        screenRes = XRRGetScreenResources(dpy, root);
-    }
-    if (!screenRes) {
-        std::cerr << "Failed to get screen resources" << std::endl;
+    int rrEventBase = 0, rrErrorBase = 0;
+    if (!XRRQueryExtension(dpy, &rrEventBase, &rrErrorBase)) {
+        std::cout << "XRandR extension not available" << std::endl;
         XCloseDisplay(dpy);
-        return 3;
+        return 0;
     }
+    std::cout << "RANDR extension available (event base: " << rrEventBase << ", error base: " << rrErrorBase << ")" << std::endl;
 
-    std::cout << "\nVideo Output Ports (" << screenRes->noutput << "):" << std::endl;
-    for (int i = 0; i < screenRes->noutput; ++i) {
-        RROutput output = screenRes->outputs[i];
-        XRROutputInfo* outInfo = XRRGetOutputInfo(dpy, screenRes, output);
-        if (!outInfo) {
-            std::cout << "  output #" << i << ": <unknown> (failed to query)" << std::endl;
+    XRRSelectInput(dpy, root,
+                   RRScreenChangeNotifyMask |
+                   RRCrtcChangeNotifyMask |
+                   RROutputChangeNotifyMask |
+                   RROutputPropertyNotifyMask);
+
+    std::cout << "\nMonitoring for hotplug events... (Ctrl+C to exit)" << std::endl;
+    while (true) {
+        XEvent ev;
+        XNextEvent(dpy, &ev);
+        if (ev.type == rrEventBase + RRScreenChangeNotify) {
+            std::cout << "Event: RRScreenChangeNotify" << std::endl;
             continue;
         }
-
-        const char* name = outInfo->name ? outInfo->name : "<noname>";
-        const char* connectionStr = "UNKNOWN";
-        switch (outInfo->connection) {
-            case RR_Connected: connectionStr = "connected"; break;
-            case RR_Disconnected: connectionStr = "disconnected"; break;
-            case RR_UnknownConnection: connectionStr = "unknown"; break;
-        }
-
-        std::cout << "  " << name << " (" << connectionStr << ")";
-
-        if (outInfo->crtc != 0) {
-            XRRCrtcInfo* crtcInfo = XRRGetCrtcInfo(dpy, screenRes, outInfo->crtc);
-            if (crtcInfo) {
-                std::cout << ", mode " << crtcInfo->mode
-                          << ", geometry " << crtcInfo->x << "x" << crtcInfo->y
-                          << "+" << crtcInfo->width << "x" << crtcInfo->height;
-                XRRFreeCrtcInfo(crtcInfo);
+        if (ev.type == rrEventBase + RRNotify) {
+            XRRNotifyEvent* n = reinterpret_cast<XRRNotifyEvent*>(&ev);
+            if (n->subtype == RRNotify_OutputChange) {
+                XRROutputChangeNotifyEvent* oc = reinterpret_cast<XRROutputChangeNotifyEvent*>(&ev);
+                const char* statusStr = "UNKNOWN";
+                switch (oc->connection) {
+                    case RR_Connected: statusStr = "CONNECTED"; break;
+                    case RR_Disconnected: statusStr = "DISCONNECTED"; break;
+                    case RR_UnknownConnection: statusStr = "UNKNOWN"; break;
+                }
+                XRRScreenResources* res = XRRGetScreenResourcesCurrent(dpy, root);
+                if (!res) res = XRRGetScreenResources(dpy, root);
+                std::string outputName = std::to_string(oc->output);
+                if (res) {
+                    XRROutputInfo* info = XRRGetOutputInfo(dpy, res, oc->output);
+                    if (info) {
+                        if (info->name && info->nameLen > 0) {
+                            outputName.assign(info->name, info->name + info->nameLen);
+                        }
+                        XRRFreeOutputInfo(info);
+                    }
+                    XRRFreeScreenResources(res);
+                }
+                std::cout << "HOTPLUG: " << outputName << " " << statusStr<< std::endl;
+                        //  << " (timestamp=" << oc-><< ")"
+                continue;
+            } else if (n->subtype == RRNotify_CrtcChange) {
+                std::cout << "Event: RRCrtcChangeNotify" << std::endl;
+                continue;
+            } else if (n->subtype == RRNotify_OutputProperty) {
+                std::cout << "Event: RROutputPropertyNotify" << std::endl;
+                continue;
             }
         }
-        std::cout << std::endl;
-
-        XRRFreeOutputInfo(outInfo);
     }
 
-    XRRFreeScreenResources(screenRes);
     XCloseDisplay(dpy);
     return 0;
 }

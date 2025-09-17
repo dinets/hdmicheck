@@ -63,9 +63,9 @@ build CMakeFiles/hdmicheck.dir/main.cpp.o: CXX_COMPILER__hdmicheck_unscanned_Rel
 #############################################
 # Link the executable hdmicheck
 
-build hdmicheck: CXX_EXECUTABLE_LINKER__hdmicheck_Release CMakeFiles/hdmicheck.dir/main.cpp.o | /usr/lib/x86_64-linux-gnu/libX11.so
+build hdmicheck: CXX_EXECUTABLE_LINKER__hdmicheck_Release CMakeFiles/hdmicheck.dir/main.cpp.o | /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXrandr.so /usr/lib/x86_64-linux-gnu/libXrender.so /usr/lib/x86_64-linux-gnu/libXext.so /usr/lib/x86_64-linux-gnu/libX11.so
   FLAGS = -O3 -DNDEBUG
-  LINK_LIBRARIES = /usr/lib/x86_64-linux-gnu/libX11.so  -lXrandr
+  LINK_LIBRARIES = /usr/lib/x86_64-linux-gnu/libX11.so  /usr/lib/x86_64-linux-gnu/libXrandr.so  /usr/lib/x86_64-linux-gnu/libXrender.so  /usr/lib/x86_64-linux-gnu/libXext.so  /usr/lib/x86_64-linux-gnu/libX11.so
   OBJECT_DIR = CMakeFiles/hdmicheck.dir
   POST_BUILD = :
   PRE_LINK = :
