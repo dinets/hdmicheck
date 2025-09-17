@@ -181,7 +181,7 @@ int main(int argc, char** argv)
                 if (needXsessionRestart ==true){
                 logStream << "Going restart X"<< std::endl;
                 logWrite(&logStream);
-                popen("/srv/launcher/xsession/restart","r");
+                popen("/srv/launcher/bin/xsession/restart","r");
 
                 needXsessionRestart = false;
                 }
