@@ -130,6 +130,63 @@ int main(int argc, char** argv)
     }
    //logStream << "RANDR extension available (event base: " << rrEventBase << ", error base: " << rrErrorBase << ")" << std::endl;
    // logWrite(&logStream);
+    //
+    //
+    //XRRSelectInput(dpy, root, RROutputChangeNotifyMask | RRCrtcChangeNotifyMask);
+    //std::cout << "RANDR events enabled for hotplug detection" << std::endl;
+
+    XRRScreenResources* screenRes = XRRGetScreenResourcesCurrent(dpy, root);
+    if (!screenRes) {
+        screenRes = XRRGetScreenResources(dpy, root);
+    }
+    if (!screenRes) {
+        logStream << "Failed to get screen resources" << std::endl;
+        logWrite(&logStream);
+        XCloseDisplay(dpy);
+        return 3;
+    }
+
+    logStream << "Video Output Ports (" << screenRes->noutput << "):" << std::endl;
+    logWrite(&logStream);
+    for (int i = 0; i < screenRes->noutput; ++i) {
+        RROutput output = screenRes->outputs[i];
+        XRROutputInfo* outInfo = XRRGetOutputInfo(dpy, screenRes, output);
+        if (!outInfo) {
+            logStream<< "  output #" << i << ": <unknown> (failed to query)" << std::endl;
+
+            continue;
+        }
+
+        const char* name = outInfo->name ? outInfo->name : "<noname>";
+        const char* connectionStr = "UNKNOWN";
+        switch (outInfo->connection) {
+        case RR_Connected: connectionStr = "CONNECTED"; break;
+        case RR_Disconnected: connectionStr = "DISCONNECTED"; break;
+        case RR_UnknownConnection: connectionStr = "UNKNOWN"; break;
+        }
+
+        logStream<< "  " << name << " (" << connectionStr << ")";
+
+        if (outInfo->crtc != 0) {
+            XRRCrtcInfo* crtcInfo = XRRGetCrtcInfo(dpy, screenRes, outInfo->crtc);
+            if (crtcInfo) {
+                logStream << ", mode " << crtcInfo->mode
+                          << ", geometry " << crtcInfo->x << "x" << crtcInfo->y
+                          << "+" << crtcInfo->width << "x" << crtcInfo->height;
+
+                XRRFreeCrtcInfo(crtcInfo);
+            }
+        }
+        logStream << std::endl;
+        logWrite(&logStream);
+
+        XRRFreeOutputInfo(outInfo);
+    }
+
+    XRRFreeScreenResources(screenRes);
+
+    //
+    //
 
     XRRSelectInput(dpy, root,
                    RRScreenChangeNotifyMask |
