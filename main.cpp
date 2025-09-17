@@ -1,12 +1,90 @@
 #include <X11/Xlib.h>
 #include <X11/Xutil.h>
 #include <X11/extensions/Xrandr.h>
+#include <netinet/in.h>
 #include <iostream>
 #include <cstdlib>
 #include <string>
+#include <unistd.h>
+#include <sstream>
+
+class SingletonProcess
+{
+public:
+    SingletonProcess(uint16_t port0)
+        : socket_fd(-1)
+        , rc(1)
+        , port(port0)
+    {
+    }
+
+    ~SingletonProcess()
+    {
+        if (socket_fd != -1)
+        {
+            close(socket_fd);
+        }
+    }
+
+    bool operator()()
+    {
+        if (socket_fd == -1 || rc)
+        {
+            socket_fd = -1;
+            rc = 1;
+
+            if ((socket_fd = socket(AF_INET, SOCK_DGRAM, 0)) < 0)
+            {
+                throw std::runtime_error(std::string("Could not create socket: ") );
+            }
+            else
+            {
+                struct sockaddr_in name;
+                name.sin_family = AF_INET;
+                name.sin_port = htons (port);
+                name.sin_addr.s_addr = htonl (INADDR_ANY);
+                rc = bind (socket_fd, (struct sockaddr *) &name, sizeof (name));
+            }
+        }
+        return (socket_fd != -1 && rc == 0);
+    }
+
+    std::string GetLockFileName()
+    {
+        return "port " + std::to_string(port);
+    }
+
+private:
+    int socket_fd = -1;
+    int rc;
+    uint16_t port;
+};
+
+std::stringstream logStream;
+//void logWrite(std::string buf)
+
+void logWrite( std::stringstream *lstream)
+{
+    char buf[5000];
+    sprintf(buf,"echo $(date \'+%F %T\')\'HdmiCheck %s\' >> /srv/store/common/launcher.log",lstream->str().c_str());
+    popen(buf,"r");
+    lstream->clear();
+}
 
 int main(int argc, char** argv)
+
 {
+    logStream << "Started " << std::endl;
+    logWrite(&logStream);
+
+
+    SingletonProcess singleton(54321); // pick a port number to use that is specific to this app
+    if (!singleton())
+    {
+        std::cerr << "process running already. See " << singleton.GetLockFileName() << std::endl;
+        return 1;
+    }
+
     const char* displayName = std::getenv("DISPLAY");
     if (!displayName || displayName[0] == '\0') {
         std::cerr << "DISPLAY is not set. Set DISPLAY or run under X." << std::endl;
@@ -21,13 +99,11 @@ int main(int argc, char** argv)
 
     int screen = DefaultScreen(dpy);
     Window root = RootWindow(dpy, screen);
-    char* vendor = ServerVendor(dpy);
+
 
     std::cout << "Connected to X server: " << displayName << std::endl;
     std::cout << "Screen: " << screen << ", Root window: 0x" << std::hex << root << std::dec << std::endl;
-    if (vendor) {
-        std::cout << "Vendor: " << vendor << std::endl;
-    }
+
 
     int xextOpcode = 0, xextEventBase = 0, xextErrorBase = 0;
     if (!XQueryExtension(dpy, "RANDR", &xextOpcode, &xextEventBase, &xextErrorBase)) {
