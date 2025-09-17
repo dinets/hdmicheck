@@ -61,19 +61,22 @@ private:
 };
 
 std::stringstream logStream;
+bool needXsessionRestart;
 //void logWrite(std::string buf)
 
 void logWrite( std::stringstream *lstream)
 {
     char buf[5000];
-    sprintf(buf,"echo $(date \'+%F %T\')\'HdmiCheck %s\' >> /srv/store/common/launcher.log",lstream->str().c_str());
+    sprintf(buf,"echo $(date \"+%%F %%T\") \' HdmiCheck %s\' >> /srv/store/common/launcher.log",lstream->str().c_str());
     popen(buf,"r");
     lstream->clear();
+    lstream->str("");
 }
 
 int main(int argc, char** argv)
 
 {
+    needXsessionRestart = false ;
     logStream << "Started " << std::endl;
     logWrite(&logStream);
 
@@ -81,19 +84,23 @@ int main(int argc, char** argv)
     SingletonProcess singleton(54321); // pick a port number to use that is specific to this app
     if (!singleton())
     {
-        std::cerr << "process running already. See " << singleton.GetLockFileName() << std::endl;
+         logStream << "process running already. See " << singleton.GetLockFileName() << std::endl;
+          logWrite(&logStream);
         return 1;
     }
 
     const char* displayName = std::getenv("DISPLAY");
     if (!displayName || displayName[0] == '\0') {
-        std::cerr << "DISPLAY is not set. Set DISPLAY or run under X." << std::endl;
+        logStream << "DISPLAY is not set. Set DISPLAY or run under X." << std::endl;
+        logWrite(&logStream);
+
         return 1;
     }
 
     Display* dpy = XOpenDisplay(nullptr);
     if (!dpy) {
-        std::cerr << "Failed to open X display '" << displayName << "'." << std::endl;
+        logStream << "Failed to open X display '" << displayName << "'." << std::endl;
+        logWrite(&logStream);
         return 2;
     }
 
@@ -101,23 +108,28 @@ int main(int argc, char** argv)
     Window root = RootWindow(dpy, screen);
 
 
-    std::cout << "Connected to X server: " << displayName << std::endl;
-    std::cout << "Screen: " << screen << ", Root window: 0x" << std::hex << root << std::dec << std::endl;
+    logStream << "Connected to X server: " << displayName << std::endl;
+    logWrite(&logStream);
+
+    //std::cout << "Screen: " << screen << ", Root window: 0x" << std::hex << root << std::dec << std::endl;
 
 
     int xextOpcode = 0, xextEventBase = 0, xextErrorBase = 0;
     if (!XQueryExtension(dpy, "RANDR", &xextOpcode, &xextEventBase, &xextErrorBase)) {
-        std::cout << "RANDR extension not available" << std::endl;
+        logStream << "RANDR extension not available" << std::endl;
+         logWrite(&logStream);
         XCloseDisplay(dpy);
         return 0;
     }
     int rrEventBase = 0, rrErrorBase = 0;
     if (!XRRQueryExtension(dpy, &rrEventBase, &rrErrorBase)) {
-        std::cout << "XRandR extension not available" << std::endl;
+        logStream<< "XRandR extension not available" << std::endl;
+         logWrite(&logStream);
         XCloseDisplay(dpy);
         return 0;
     }
-    std::cout << "RANDR extension available (event base: " << rrEventBase << ", error base: " << rrErrorBase << ")" << std::endl;
+   //logStream << "RANDR extension available (event base: " << rrEventBase << ", error base: " << rrErrorBase << ")" << std::endl;
+   // logWrite(&logStream);
 
     XRRSelectInput(dpy, root,
                    RRScreenChangeNotifyMask |
@@ -125,12 +137,14 @@ int main(int argc, char** argv)
                    RROutputChangeNotifyMask |
                    RROutputPropertyNotifyMask);
 
-    std::cout << "\nMonitoring for hotplug events... (Ctrl+C to exit)" << std::endl;
+    logStream << "Monitoring for hotplug events..." << std::endl;
+    logWrite(&logStream);
     while (true) {
         XEvent ev;
         XNextEvent(dpy, &ev);
         if (ev.type == rrEventBase + RRScreenChangeNotify) {
-            std::cout << "Event: RRScreenChangeNotify" << std::endl;
+           logStream << "Event: RRScreenChangeNotify" << std::endl;
+             logWrite(&logStream);
             continue;
         }
         if (ev.type == rrEventBase + RRNotify) {
@@ -139,9 +153,14 @@ int main(int argc, char** argv)
                 XRROutputChangeNotifyEvent* oc = reinterpret_cast<XRROutputChangeNotifyEvent*>(&ev);
                 const char* statusStr = "UNKNOWN";
                 switch (oc->connection) {
-                    case RR_Connected: statusStr = "CONNECTED"; break;
+                    case RR_Connected: statusStr = "CONNECTED";
+                   // popen("/srv/launcher/xsession/restart","r");
+                         needXsessionRestart = true ;
+                    break;
                     case RR_Disconnected: statusStr = "DISCONNECTED"; break;
-                    case RR_UnknownConnection: statusStr = "UNKNOWN"; break;
+                    case RR_UnknownConnection: statusStr = "UNKNOWN";
+                        needXsessionRestart = true ;
+                    break;
                 }
                 XRRScreenResources* res = XRRGetScreenResourcesCurrent(dpy, root);
                 if (!res) res = XRRGetScreenResources(dpy, root);
@@ -156,14 +175,27 @@ int main(int argc, char** argv)
                     }
                     XRRFreeScreenResources(res);
                 }
-                std::cout << "HOTPLUG: " << outputName << " " << statusStr<< std::endl;
+                logStream << "HOTPLUG: " << outputName << " " << statusStr<< std::endl;
+                logWrite(&logStream);
+
+                if (needXsessionRestart ==true){
+                logStream << "Going restart X"<< std::endl;
+                logWrite(&logStream);
+                popen("/srv/launcher/xsession/restart","r");
+
+                needXsessionRestart = false;
+                }
+
+
                         //  << " (timestamp=" << oc-><< ")"
                 continue;
             } else if (n->subtype == RRNotify_CrtcChange) {
-                std::cout << "Event: RRCrtcChangeNotify" << std::endl;
+                logStream << "Event: RRCrtcChangeNotify" << std::endl;
+                logWrite(&logStream);
                 continue;
             } else if (n->subtype == RRNotify_OutputProperty) {
-                std::cout << "Event: RROutputPropertyNotify" << std::endl;
+               logStream << "Event: RROutputPropertyNotify" << std::endl;
+               logWrite(&logStream);
                 continue;
             }
         }
